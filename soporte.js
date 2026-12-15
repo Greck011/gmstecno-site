@@ -53,7 +53,7 @@
       resultado: 'Equipo limpio y reensamblado.',
       duracion: '',
       tags: ['Dell', 'Mantenimiento preventivo', 'Limpieza'],
-      images: [{ "src": "images/soporte/HW_1.jpg" },
+      images: [{ "src": "images/soporte/HW/HW_1.jpg" },
       { "src": "images/soporte/HW/HW_2.jpg" },
       { "src": "images/soporte/HW/HW_3.jpg" },
       { "src": "images/soporte/HW/HW_4.jpg" },
