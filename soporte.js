@@ -76,7 +76,8 @@
       resultado: 'Respaldo completo, salvo la carpeta de iCloud (errores de acceso), que ya estaba sincronizada con el iPhone del cliente.',
       duracion: '4–5 h',
       tags: ['Respaldo', 'NVMe', 'Windows'],
-      images: [{ src: "images/soporte/RD/RD_1.jpg", caption: "Respaldo de Documentos" },]
+      images: [{ 
+        src: "images/soporte/RD/RD_1.jpg", caption: "Respaldo de Documentos" },]
     },
     {
       id: 'GMS-005', cat: 'software', icon: '🖥️',
