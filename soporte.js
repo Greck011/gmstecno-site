@@ -93,7 +93,7 @@
     {
       id: 'GMS-006', cat: 'Impresora Epson L4260', icon: '🖨️',
       title: 'Error en impresora Epson L4260',
-      resumen: 'La impresora nesecita mantenimiento.',
+      resumen: 'La impresora nesecita mantenimiento para resolver el error.',
       problema: 'La impresora muestra un error de almuadillas o E - 11.',
       diagnostico: 'El error E-11 indica que la impresora necesita un reseteo de los contadores de impresión.',
       solucion: 'Reseteo de los contadores de la impresora.',
