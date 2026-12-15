@@ -45,7 +45,7 @@
     },
     {
       id: 'GMS-003', cat: 'hardware', icon: '🧹',
-      title: 'Limpieza física y mantenimiento de laptop Dell',
+      title: 'Limpieza física y mantenimiento de laptop Dell, PC escritorio',
       resumen: 'Mantenimiento preventivo interno: limpieza de polvo con desmontaje correcto del equipo.',
       problema: 'Laptop que requería limpieza interna.',
       diagnostico: 'En este modelo, para llegar a la tapa inferior primero hay que retirar el teclado.',
@@ -53,7 +53,12 @@
       resultado: 'Equipo limpio y reensamblado.',
       duracion: '',
       tags: ['Dell', 'Mantenimiento preventivo', 'Limpieza'],
-      images: []
+      images: [{ "src": "images/soporte/gms-003/HW_1.jpg" },
+      { "src": "images/soporte/gms-003/HW_2.jpg" },
+      { "src": "images/soporte/gms-003/HW_3.jpg" },
+      { "src": "images/soporte/gms-003/HW_4.jpg" },
+      { "src": "images/soporte/gms-003/HW_5.jpg" }]
+
     },
     {
       id: 'GMS-004', cat: 'datos', icon: '💾',
@@ -65,7 +70,7 @@
       resultado: 'Respaldo completo, salvo la carpeta de iCloud (errores de acceso), que ya estaba sincronizada con el iPhone del cliente.',
       duracion: '4–5 h',
       tags: ['Respaldo', 'NVMe', 'Windows'],
-      images: []
+      images: [{ src: "images/soporte/gms-004/RD_1.jpg", caption: "Respaldo de Documentos" },]
     },
     {
       id: 'GMS-005', cat: 'software', icon: '🖥️',
@@ -78,7 +83,19 @@
       duracion: 'Visitas periódicas',
       tags: ['Windows', 'Mantenimiento preventivo', 'Empresas'],
       images: []
-    }
+    },
+    {
+      id: 'GMS-006', cat: 'Impresora Epson L4260', icon: '🖨️',
+      title: 'Error en impresora Epson L4260',
+      resumen: 'La impresora nesecita mantenimiento.',
+      problema: 'La impresora muestra un error de almuadillas o E - 11.',
+      diagnostico: '',
+      solucion: 'Reseteo de los contadores de la impresora.',
+      resultado: 'Al resetear los contadores, la impresora volvió a funcionar correctamente.',
+      duracion: '30 min',
+      tags: ['Epson', 'Impresora', 'Mantenimiento'],
+      images: [{src: "images/soporte/gms-006/EP_1.jpg", src: "images/soporte/gms-006/EP_2.jpg", src: "images/soporte/gms-006/EP_3.jpg",src: "images/soporte/gms-006/EP_4.jpg"}]
+    },
   ];
 
   const CAT_LABEL = { todos: 'todos', hardware: 'hardware', redes: 'redes', software: 'software', datos: 'datos' };
@@ -109,7 +126,7 @@
 
       <div class="sp-filters" role="group" aria-label="Filtrar por categoría">
         ${Object.keys(CAT_LABEL).map((k, i) =>
-          `<button type="button" class="sp-chip" data-filter="${k}" aria-pressed="${i === 0}">--${CAT_LABEL[k]}</button>`).join('')}
+    `<button type="button" class="sp-chip" data-filter="${k}" aria-pressed="${i === 0}">--${CAT_LABEL[k]}</button>`).join('')}
       </div>
 
       <div class="sp-grid" id="spGrid"></div>
@@ -196,7 +213,7 @@
 
   const $ = id => viewer.querySelector('#' + id);
   const stage = $('svStage'), img = $('svImg'), caption = $('svCaption'),
-        thumbs = $('svThumbs'), info = $('svInfo'), prev = $('svPrev'), next = $('svNext');
+    thumbs = $('svThumbs'), info = $('svInfo'), prev = $('svPrev'), next = $('svNext');
 
   let cur = null, idx = 0, lastFocus = null;
 
