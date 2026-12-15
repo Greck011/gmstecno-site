@@ -102,10 +102,11 @@
       duracion: '30 min',
       tags: ['Epson', 'Impresora', 'Mantenimiento'],
       images: [
-        {src: "images/soporte/EP/EP_1.JPG"},
-        {src: "images/soporte/EP/EP_2.JPG"},
-        {src: "images/soporte/EP/EP_3.jpg"},
-        {src: "images/soporte/EP/EP_4.jpg"}]
+        { src: "images/soporte/EP/EP_1.JPG" },
+        { src: "images/soporte/EP/EP_2.JPG" },
+        { src: "images/soporte/EP/EP_3.jpg" },
+        { src: "images/soporte/EP/EP_4.jpg" }
+      ]
     },
   ];
 
