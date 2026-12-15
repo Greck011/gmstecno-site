@@ -53,11 +53,11 @@
       resultado: 'Equipo limpio y reensamblado.',
       duracion: '',
       tags: ['Dell', 'Mantenimiento preventivo', 'Limpieza'],
-      images: [{ "src": "images/soporte/gms-003/HW_1.jpg" },
-      { "src": "images/soporte/gms-003/HW_2.jpg" },
-      { "src": "images/soporte/gms-003/HW_3.jpg" },
-      { "src": "images/soporte/gms-003/HW_4.jpg" },
-      { "src": "images/soporte/gms-003/HW_5.jpg" }]
+      images: [{ "src": "images/soporte/HW_1.jpg" },
+      { "src": "images/soporte/HW_2.jpg" },
+      { "src": "images/soporte//HW_3.jpg" },
+      { "src": "images/soporte//HW_4.jpg" },
+      { "src": "images/soporte/HW_5.jpg" }]
 
     },
     {
@@ -70,7 +70,7 @@
       resultado: 'Respaldo completo, salvo la carpeta de iCloud (errores de acceso), que ya estaba sincronizada con el iPhone del cliente.',
       duracion: '4–5 h',
       tags: ['Respaldo', 'NVMe', 'Windows'],
-      images: [{ src: "images/soporte/gms-004/RD_1.jpg", caption: "Respaldo de Documentos" },]
+      images: [{ src: "images/soporte/RD_1.jpg", caption: "Respaldo de Documentos" },]
     },
     {
       id: 'GMS-005', cat: 'software', icon: '🖥️',
@@ -94,7 +94,12 @@
       resultado: 'Al resetear los contadores, la impresora volvió a funcionar correctamente.',
       duracion: '30 min',
       tags: ['Epson', 'Impresora', 'Mantenimiento'],
-      images: [{src: "images/soporte/gms-006/EP_1.jpg", src: "images/soporte/gms-006/EP_2.jpg", src: "images/soporte/gms-006/EP_3.jpg",src: "images/soporte/gms-006/EP_4.jpg"}]
+      images: [{
+        src: "images/soporte/EP_1.jpg", 
+        src: "images/soporte/EP_2.jpg",
+        src: "images/soporte/EP_3.jpg",
+        src: "images/soporte/EP_4.jpg"
+      }]
     },
   ];
 
