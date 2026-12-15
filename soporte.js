@@ -45,7 +45,7 @@
     },
     {
       id: 'GMS-003', cat: 'hardware', icon: '🧹',
-      title: 'Limpieza física y mantenimiento de laptop Dell, PC escritorio',
+      title: 'Limpieza física y mantenimiento de PC escritorio y laptop Dell.',
       resumen: 'Mantenimiento preventivo interno: limpieza de polvo con desmontaje correcto del equipo.',
       problema: 'Laptop que requería limpieza interna.',
       diagnostico: 'En este modelo, para llegar a la tapa inferior primero hay que retirar el teclado.',
@@ -64,7 +64,7 @@
       { "src": "images/soporte/HW/HW_9.jpg" },
       { "src": "images/soporte/HW/HW_10.jpg" },
       { "src": "images/soporte/HW/HW_11.jpg" },
-      { "src": "images/soporte/HW/HW_12.jpg" },]
+      { "src": "images/soporte/HW/HW_12.jpg" }]
     },
     {
       id: 'GMS-004', cat: 'datos', icon: '💾',
@@ -101,7 +101,7 @@
       duracion: '30 min',
       tags: ['Epson', 'Impresora', 'Mantenimiento'],
       images: [{
-        src: "images/soporte/EP/EP_1.JPG", 
+        src: "images/soporte/EP/EP_1.JPG",
         src: "images/soporte/EP/EP_2.JPG",
         src: "images/soporte/EP/EP_3.jpg",
         src: "images/soporte/EP/EP_4.jpg"
