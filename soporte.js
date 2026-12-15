@@ -57,8 +57,14 @@
       { "src": "images/soporte/HW/HW_2.jpg" },
       { "src": "images/soporte/HW/HW_3.jpg" },
       { "src": "images/soporte/HW/HW_4.jpg" },
-      { "src": "images/soporte/HW/HW_5.jpg" }]
-
+      { "src": "images/soporte/HW/HW_5.jpg" },
+      { "src": "images/soporte/HW/HW_6.jpg" },
+      { "src": "images/soporte/HW/HW_7.jpg" },
+      { "src": "images/soporte/HW/HW_8.jpg" },
+      { "src": "images/soporte/HW/HW_9.jpg" },
+      { "src": "images/soporte/HW/HW_10.jpg" },
+      { "src": "images/soporte/HW/HW_11.jpg" },
+      { "src": "images/soporte/HW/HW_12.jpg" },]
     },
     {
       id: 'GMS-004', cat: 'datos', icon: '💾',
