@@ -89,14 +89,14 @@
       title: 'Error en impresora Epson L4260',
       resumen: 'La impresora nesecita mantenimiento.',
       problema: 'La impresora muestra un error de almuadillas o E - 11.',
-      diagnostico: '',
+      diagnostico: 'El error E-11 indica que la impresora necesita un reseteo de los contadores de impresión.',
       solucion: 'Reseteo de los contadores de la impresora.',
       resultado: 'Al resetear los contadores, la impresora volvió a funcionar correctamente.',
       duracion: '30 min',
       tags: ['Epson', 'Impresora', 'Mantenimiento'],
       images: [{
         src: "images/soporte/EP/EP_1.jpg", 
-        src: "images/soporte/EP/EP_2.jpg",
+        src: "images/soporte/EP/EP_2.JPG",
         src: "images/soporte/EP/EP_3.jpg",
         src: "images/soporte/EP/EP_4.jpg"
       }]
