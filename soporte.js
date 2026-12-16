@@ -108,6 +108,21 @@
         { src: "images/soporte/EP/EP_4.jpg" }
       ]
     },
+    {
+      id: 'GMS-007', cat: 'Macbook Pro 2012', icon: '💻',
+      title: 'Mantenimiento de hardware y software de Macbook Pro 2012',
+      resumen: 'La macbook necesita mantenimiento.',
+      problema: 'Se Calentaba bastante.',
+      diagnostico: 'El problema era de sobrecalentamiento del sistema y causaba problemas de rendimiento.',
+      solucion: 'Limpieza de macbook, cambio de pasta termica y restauración del sistema.',
+      resultado: 'Funcionamiento normal del sistema sin calentamiento.',
+      duracion: '3 h',
+      tags: ['Macbook', 'Hardware', 'Mantenimiento'],
+      images: [
+        { src: "images/soporte/MB/MB_1.JPG" },
+        { src: "images/soporte/MB/MB_2.MP4" }
+      ]
+    },
   ];
 
   const CAT_LABEL = { todos: 'todos', hardware: 'hardware', redes: 'redes', software: 'software', datos: 'datos' };
