@@ -29,7 +29,10 @@
       resultado: 'Equipo operativo y entregado al cliente.',
       duracion: '',
       tags: ['UEFI', 'Secure Boot', 'Gateway'],
-      images: []
+      images: 
+        [
+          {src: "images/soporte/SBGate/SBGate_1"}
+        ]
     },
     {
       id: 'GMS-002', cat: 'redes', icon: '📡',
@@ -41,7 +44,10 @@
       resultado: 'Repetidor enlazado y extendiendo la señal correctamente.',
       duracion: '',
       tags: ['WDS', 'Wi-Fi', 'Nexxt', 'Repetidor'],
-      images: []
+      images: 
+        [
+          {src: "images/soporte/RD/RD_1"}
+        ]
     },
     {
       id: 'GMS-003', cat: 'hardware', icon: '🧹',
