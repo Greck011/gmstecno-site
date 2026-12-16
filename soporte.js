@@ -132,7 +132,7 @@
       tags: ['Macbook', 'Software', 'Hardware', 'Mantenimiento'],
       images: 
       [
-        { src: "images/soporte/MB/MB_1.MP4" }
+        { src: "images/soporte/MB/MB_1.mp4" }
       ]
     },
   ];
