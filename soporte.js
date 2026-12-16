@@ -85,7 +85,8 @@
       resultado: 'Respaldo completo, salvo la carpeta de iCloud (errores de acceso), que ya estaba sincronizada con el iPhone del cliente.',
       duracion: '4–5 h',
       tags: ['Respaldo', 'NVMe', 'Windows'],
-      images: [
+      images: 
+      [
         {src: "images/soporte/RD/RD_1.jpg"}
       ]
     },
@@ -111,7 +112,8 @@
       resultado: 'Al resetear los contadores, la impresora volvió a funcionar correctamente.',
       duracion: '30 min',
       tags: ['Epson', 'Impresora', 'Mantenimiento'],
-      images: [
+      images: 
+      [
         { src: "images/soporte/EP/EP_1.JPG" },
         { src: "images/soporte/EP/EP_2.JPG" },
         { src: "images/soporte/EP/EP_3.jpg" },
@@ -129,9 +131,9 @@
       duracion: '3 h',
       tags: ['Macbook', 'Software', 'Hardware', 'Mantenimiento'],
       images: 
-        [
+      [
         { src: "images/soporte/MB/MB_1.MP4" }
-        ]
+      ]
     },
   ];
 
