@@ -54,17 +54,17 @@
       duracion: '',
       tags: ['Dell', 'Mantenimiento preventivo', 'Limpieza'],
       images: [{ "src": "images/soporte/HW/HW_1.jpg" },
-      { "src": "images/soporte/HW/HW_2.jpg" },
-      { "src": "images/soporte/HW/HW_3.jpg" },
-      { "src": "images/soporte/HW/HW_4.jpg" },
-      { "src": "images/soporte/HW/HW_5.jpg" },
-      { "src": "images/soporte/HW/HW_6.jpg" },
-      { "src": "images/soporte/HW/HW_7.jpg" },
-      { "src": "images/soporte/HW/HW_8.jpg" },
-      { "src": "images/soporte/HW/HW_9.jpg" },
-      { "src": "images/soporte/HW/HW_10.jpg" },
-      { "src": "images/soporte/HW/HW_11.jpg" },
-      { "src": "images/soporte/HW/HW_12.jpg" }]
+      { src: "images/soporte/HW/HW_2.jpg" },
+      { src: "images/soporte/HW/HW_3.jpg" },
+      { src: "images/soporte/HW/HW_4.jpg" },
+      { src: "images/soporte/HW/HW_5.jpg" },
+      { src: "images/soporte/HW/HW_6.jpg" },
+      { src: "images/soporte/HW/HW_7.jpg" },
+      { src: "images/soporte/HW/HW_8.jpg" },
+      { src: "images/soporte/HW/HW_9.jpg" },
+      { src: "images/soporte/HW/HW_10.jpg" },
+      { src: "images/soporte/HW/HW_11.jpg" },
+      { src: "images/soporte/HW/HW_12.jpg" }]
     },
     {
       id: 'GMS-004', cat: 'datos', icon: '💾',
@@ -76,8 +76,9 @@
       resultado: 'Respaldo completo, salvo la carpeta de iCloud (errores de acceso), que ya estaba sincronizada con el iPhone del cliente.',
       duracion: '4–5 h',
       tags: ['Respaldo', 'NVMe', 'Windows'],
-      images: [{ 
-        src: "images/soporte/RD/RD_1.jpg", caption: "Respaldo de Documentos" },]
+      images: [
+        {src: "images/soporte/RD/RD_1.jpg", caption: "Respaldo de Documentos" }
+      ]
     },
     {
       id: 'GMS-005', cat: 'software', icon: '🖥️',
@@ -102,10 +103,10 @@
       duracion: '30 min',
       tags: ['Epson', 'Impresora', 'Mantenimiento'],
       images: [
-        { "src": "images/soporte/EP/EP_1.JPG" },
-        { "src": "images/soporte/EP/EP_2.JPG" },
-        { "src": "images/soporte/EP/EP_3.jpg" },
-        { "src": "images/soporte/EP/EP_4.jpg" }
+        { src: "images/soporte/EP/EP_1.JPG" },
+        { src: "images/soporte/EP/EP_2.JPG" },
+        { src: "images/soporte/EP/EP_3.jpg" },
+        { src: "images/soporte/EP/EP_4.jpg" }
       ]
     },
     {
@@ -119,7 +120,7 @@
       duracion: '3 h',
       tags: ['Macbook', 'Software', 'Hardware', 'Mantenimiento'],
       images: [
-        { "src": "images/soporte/MB/MB_1.MP4" }
+        { src: "images/soporte/MB/MB_1.MP4" }
       ]
     },
   ];
