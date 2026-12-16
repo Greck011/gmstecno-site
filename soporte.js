@@ -128,9 +128,10 @@
       resultado: 'Funcionamiento normal del sistema sin calentamiento.',
       duracion: '3 h',
       tags: ['Macbook', 'Software', 'Hardware', 'Mantenimiento'],
-      images: [
+      images: 
+        [
         { src: "images/soporte/MB/MB_1.MP4" }
-      ]
+        ]
     },
   ];
 
