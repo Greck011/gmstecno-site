@@ -119,8 +119,7 @@
       duracion: '3 h',
       tags: ['Macbook', 'Software', 'Hardware', 'Mantenimiento'],
       images: [
-        { src: "images/soporte/MB/MB_1.JPG" },
-        { src: "images/soporte/MB/MB_2.MP4" }
+        { src: "images/soporte/MB/MB_1.MP4" }
       ]
     },
   ];
