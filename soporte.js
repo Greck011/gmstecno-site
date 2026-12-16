@@ -46,7 +46,7 @@
       tags: ['WDS', 'Wi-Fi', 'Nexxt', 'Repetidor'],
       images: 
         [
-          {src: "images/soporte/RD/RD_1"}
+          {src: "images/soporte/RN/RN_1"}
         ]
     },
     {
@@ -59,7 +59,9 @@
       resultado: 'Equipo limpio y reensamblado.',
       duracion: '',
       tags: ['Dell', 'Mantenimiento preventivo', 'Limpieza'],
-      images: [{ "src": "images/soporte/HW/HW_1.jpg" },
+      images: 
+        [
+      { src: "images/soporte/HW/HW_1.jpg" },
       { src: "images/soporte/HW/HW_2.jpg" },
       { src: "images/soporte/HW/HW_3.jpg" },
       { src: "images/soporte/HW/HW_4.jpg" },
@@ -70,7 +72,8 @@
       { src: "images/soporte/HW/HW_9.jpg" },
       { src: "images/soporte/HW/HW_10.jpg" },
       { src: "images/soporte/HW/HW_11.jpg" },
-      { src: "images/soporte/HW/HW_12.jpg" }]
+      { src: "images/soporte/HW/HW_12.jpg" }
+        ]
     },
     {
       id: 'GMS-004', cat: 'datos', icon: '💾',
@@ -83,7 +86,7 @@
       duracion: '4–5 h',
       tags: ['Respaldo', 'NVMe', 'Windows'],
       images: [
-        {src: "images/soporte/RD/RD_1.jpeg", caption: "Respaldo de Documentos" }
+        {src: "images/soporte/RD/RD_1.jpg"}
       ]
     },
     {
