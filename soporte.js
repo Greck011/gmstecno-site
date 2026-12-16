@@ -117,7 +117,7 @@
       solucion: 'Limpieza de macbook, cambio de pasta termica y restauración del sistema.',
       resultado: 'Funcionamiento normal del sistema sin calentamiento.',
       duracion: '3 h',
-      tags: ['Macbook', 'Hardware', 'Mantenimiento'],
+      tags: ['Macbook', 'Software', 'Hardware', 'Mantenimiento'],
       images: [
         { src: "images/soporte/MB/MB_1.JPG" },
         { src: "images/soporte/MB/MB_2.MP4" }
