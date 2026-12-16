@@ -77,7 +77,7 @@
       duracion: '4–5 h',
       tags: ['Respaldo', 'NVMe', 'Windows'],
       images: [
-        {src: "images/soporte/RD/RD_1.jpg", caption: "Respaldo de Documentos" }
+        {src: "images/soporte/RD/RD_1.jpeg", caption: "Respaldo de Documentos" }
       ]
     },
     {
